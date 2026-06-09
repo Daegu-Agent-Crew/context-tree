@@ -38,13 +38,13 @@ You are working in a **Context Tree** — the living source of truth for decisio
 
 - **Tree repo:** `context-tree`
 - **Tree mode:** `shared`
-- **Published tree URL:** _pending publish_
+- **Published tree URL:** <https://github.com/Daegu-Agent-Crew/context-tree.git>
 
 <!--
 FIRST-TREE-TREE-IDENTITY: managed-block-v1
 FIRST-TREE-TREE-REPO: `context-tree`
 FIRST-TREE-TREE-MODE: `shared`
-FIRST-TREE-TREE-PUBLISHED-URL: pending publish
+FIRST-TREE-TREE-PUBLISHED-URL: `https://github.com/Daegu-Agent-Crew/context-tree.git`
 -->
 <!-- END FIRST-TREE-TREE-IDENTITY -->
 
