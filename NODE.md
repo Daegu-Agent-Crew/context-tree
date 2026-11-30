@@ -18,6 +18,7 @@ The living source of truth for your organization. A structured knowledge base th
 ## Domains
 
 - **[members/](members/NODE.md)** — Team member definitions and responsibilities.
+- **[repos/agent_builder_public/](repos/agent_builder_public/NODE.md)** — Shared creative direction for the agent builder public repo.
 
 ---
 
